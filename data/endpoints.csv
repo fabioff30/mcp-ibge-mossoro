@@ -1,0 +1,22 @@
+Curso CREA-RN — Letramento de Dados,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4
+Bloco 2 — APIs públicas IBGE/SIDRA para responder: Vale a pena construir em Mossoró?,,,,
+Código IBGE de Mossoró: 2408003 | Código UF do RN: 24,,,,
+,,,,
+#,Categoria,O que responde,URL do endpoint,Observações
+DEMOGRAFIA,,,,
+1.1,Demografia,População de Mossoró por faixa etária (Censo 2022),"https://servicodados.ibge.gov.br/api/v3/agregados/9514/periodos/2022/variaveis/93?localidades=N6[2408003]&classificacao=2[6794]|287[93070,93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097,93098,49108,49109,60040,60041,6653]",Piramide etaria da cidade de Mossoró. 
+1.2,Demografia,População total de Mossoró em 2022,https://servicodados.ibge.gov.br/api/v3/agregados/9514/periodos/2022/variaveis/93?localidades=N6[2408003],Versão simples sem desagregação. Bom para rodar uma demo
+1.3,Demografia,Série histórica: evolução populacional últimos 6 anos,https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-6/variaveis/9324?localidades=N6[2408003],Estimativas anuais de populacao.
+ECONOMIA E RENDA,,,,
+2.1,Economia,PIB da cidade de Mossoró,https://servicodados.ibge.gov.br/api/v3/agregados/5938/periodos/2022/variaveis/37?localidades=N6[2408003],Produto Interno Bruto de Mossoró. 
+2.2,Economia,Comparativo PIB Mossoró vs municípios vizinhos,"https://servicodados.ibge.gov.br/api/v3/agregados/5938/periodos/2022/variaveis/37?localidades=N6[2408003,2408102,2401453,2402303]","Mossoro, Natal, Barauna, Caraubas. "
+2.3,Economia,Renda mensal do trabalhador (14+) em Mossoró. Censo 2022,https://servicodados.ibge.gov.br/api/v3/agregados/10280/periodos/2022/variaveis/13536|13537?localidades=N6[2408003]&classificacao=2[6794]|11913[96165],Renda média mensal do trabalhador de Mossoró segundo o Censo de 2022
+HABITAÇÃO,,,,
+3.1,Habitação,Número de domicílios particulares em Mossoró,https://servicodados.ibge.gov.br/api/v3/agregados/4712/periodos/2022/variaveis/381?localidades=N6[2408003],Censo 2022. CORRIGIDO: o agregado 9605 (populacao por cor/raca) nao tem a variavel 381. Trocado para o agregado 4712 (Domicilios particulares permanentes ocupados).
+3.2,Habitação,Densidade demográfica e área territorial,https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/614|6318?localidades=N6[2408003],"CORRIGIDO: a variavel 614 nao existe no agregado 4709. Trocado para o agregado 4714 (Populacao, Area territorial e Densidade demografica), variaveis 614 (densidade) e 6318 (area)."
+2026-03-03 00:00:00,Habitação,Dados agregados de Bairro,https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_xlsx/Agregados_por_bairros_basico_BR_20260520.zip,Dados agregados dos bairros de Mossoró
+2026-04-03 00:00:00,Habitação,Esgotamento sanitário em Mossoró,https://servicodados.ibge.gov.br/api/v3/agregados/6805/periodos/2022/variaveis/381?localidades=N6[2408003]&classificacao=11558[all],Penetração do esgotamento sanitário de Mossoró
+2026-05-03 00:00:00,Habitação,Esgotamento sanitário por bairro de Mossoró ,https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_xlsx/Agregados_por_bairros_caracteristicas_domicilio2_BR_20250417.zip,Código 2408003 em CD_BAIRRO
+2026-05-03 00:00:00,Habitação,Dicionário de dados do Esgotamento Sanitário,https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20260520.xlsx,Dicionário de dados para interpretar planilha de esogtamento sanitário
+REFERÊNCIA VISUAL (não-API),,,,
+2026-01-04 00:00:00,Visual,Página panorâmica de Mossoró no Cidades@,https://cidades.ibge.gov.br/brasil/rn/mossoro/panorama,Exemplo de visualização de dados

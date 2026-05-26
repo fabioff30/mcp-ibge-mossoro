@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Compilation outputs
+build/
+dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Development/Local files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env

@@ -1,0 +1,31 @@
+{
+  "name": "mcp-ibge-mossoro",
+  "version": "1.0.0",
+  "description": "MCP Server to query live IBGE APIs and local Censo 2022 neighborhood data for Mossoró (RN)",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-ibge-mossoro": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "mcp",
+    "ibge",
+    "mossoro",
+    "censo",
+    "model-context-protocol"
+  ],
+  "author": "Fabio Farias Figueirôa",
+  "license": "MIT"
+}

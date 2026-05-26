@@ -1,0 +1,82 @@
+[
+  {
+    "id": "13536",
+    "variavel": "Valor do rendimento nominal médio mensal de todos os trabalhos das pessoas de 14 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho",
+    "unidade": "Reais",
+    "resultados": [
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "6794": "Total"
+            }
+          },
+          {
+            "id": "11913",
+            "nome": "Posição na ocupação e categoria do emprego no trabalho principal",
+            "categoria": {
+              "96165": "Total"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "2445.67"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "13537",
+    "variavel": "Valor do rendimento nominal mediano mensal de todos os trabalhos das pessoas de 14 anos ou mais de idade, ocupadas na semana de referência, com rendimento de trabalho",
+    "unidade": "Reais",
+    "resultados": [
+      {
+        "classificacoes": [
+          {
+            "id": "2",
+            "nome": "Sexo",
+            "categoria": {
+              "6794": "Total"
+            }
+          },
+          {
+            "id": "11913",
+            "nome": "Posição na ocupação e categoria do emprego no trabalho principal",
+            "categoria": {
+              "96165": "Total"
+            }
+          }
+        ],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "1300.00"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

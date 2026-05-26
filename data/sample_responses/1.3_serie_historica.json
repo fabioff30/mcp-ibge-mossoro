@@ -1,0 +1,32 @@
+[
+  {
+    "id": "9324",
+    "variavel": "População residente estimada",
+    "unidade": "Pessoas",
+    "resultados": [
+      {
+        "classificacoes": [],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2018": "294076",
+              "2019": "297378",
+              "2020": "300618",
+              "2021": "303792",
+              "2024": "278034",
+              "2025": "278587"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

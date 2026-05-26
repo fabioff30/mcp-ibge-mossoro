@@ -1,0 +1,52 @@
+[
+  {
+    "id": "614",
+    "variavel": "Densidade demográfica",
+    "unidade": "Habitante por quilômetro quadrado",
+    "resultados": [
+      {
+        "classificacoes": [],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "126.03"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6318",
+    "variavel": "Área da unidade territorial",
+    "unidade": "Quilômetros quadrados",
+    "resultados": [
+      {
+        "classificacoes": [],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "2099.334"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

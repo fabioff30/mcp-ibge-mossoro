@@ -1,0 +1,27 @@
+[
+  {
+    "id": "37",
+    "variavel": "Produto Interno Bruto a preços correntes",
+    "unidade": "Mil Reais",
+    "resultados": [
+      {
+        "classificacoes": [],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "9582885"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

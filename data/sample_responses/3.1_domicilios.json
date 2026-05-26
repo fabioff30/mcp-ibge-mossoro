@@ -1,0 +1,27 @@
+[
+  {
+    "id": "381",
+    "variavel": "Domicílios particulares permanentes ocupados",
+    "unidade": "Domicílios",
+    "resultados": [
+      {
+        "classificacoes": [],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "92467"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

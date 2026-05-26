@@ -1,0 +1,66 @@
+[
+  {
+    "id": "37",
+    "variavel": "Produto Interno Bruto a preços correntes",
+    "unidade": "Mil Reais",
+    "resultados": [
+      {
+        "classificacoes": [],
+        "series": [
+          {
+            "localidade": {
+              "id": "2408003",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Mossoró (RN)"
+            },
+            "serie": {
+              "2022": "9582885"
+            }
+          },
+          {
+            "localidade": {
+              "id": "2408102",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Natal (RN)"
+            },
+            "serie": {
+              "2022": "27497422"
+            }
+          },
+          {
+            "localidade": {
+              "id": "2401453",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Baraúna (RN)"
+            },
+            "serie": {
+              "2022": "783899"
+            }
+          },
+          {
+            "localidade": {
+              "id": "2402303",
+              "nivel": {
+                "id": "N6",
+                "nome": "Município"
+              },
+              "nome": "Caraúbas (RN)"
+            },
+            "serie": {
+              "2022": "538285"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
